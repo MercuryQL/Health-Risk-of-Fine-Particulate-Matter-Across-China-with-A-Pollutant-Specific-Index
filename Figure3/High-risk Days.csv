@@ -1,0 +1,601 @@
+City_Group,Year,Indicator,Proportion
+BTH,2016,All-cause Mortality,0.0145
+BTH,2016,All-cause Mortality_UCI,0.0147
+BTH,2016,All-cause Mortality_LCI,0.0143
+BTH,2016,CVD Mortality,0.0145
+BTH,2016,CVD Mortality_UCI,0.0147
+BTH,2016,CVD Mortality_LCI,0.0143
+BTH,2016,CVD hospital admissions,0.0141
+BTH,2016,CVD hospital admissions_UCI,0.0143
+BTH,2016,CVD hospital admissions_LCI,0.0138
+BTH,2016,RD Mortality,0.0143
+BTH,2016,RD Mortality_UCI,0.0146
+BTH,2016,RD Mortality_LCI,0.014
+BTH,2016,RD hospital admissions,0.0142
+BTH,2016,RD hospital admissions_UCI,0.0145
+BTH,2016,RD hospital admissions_LCI,0.0139
+BTH,2017,All-cause Mortality,0.0226
+BTH,2017,All-cause Mortality_UCI,0.0229
+BTH,2017,All-cause Mortality_LCI,0.0224
+BTH,2017,CVD Mortality,0.0226
+BTH,2017,CVD Mortality_UCI,0.0229
+BTH,2017,CVD Mortality_LCI,0.0224
+BTH,2017,CVD hospital admissions,0.0221
+BTH,2017,CVD hospital admissions_UCI,0.0224
+BTH,2017,CVD hospital admissions_LCI,0.0217
+BTH,2017,RD Mortality,0.0224
+BTH,2017,RD Mortality_UCI,0.0227
+BTH,2017,RD Mortality_LCI,0.022
+BTH,2017,RD hospital admissions,0.0222
+BTH,2017,RD hospital admissions_UCI,0.0226
+BTH,2017,RD hospital admissions_LCI,0.0219
+BTH,2018,All-cause Mortality,0.0126
+BTH,2018,All-cause Mortality_UCI,0.0128
+BTH,2018,All-cause Mortality_LCI,0.0125
+BTH,2018,CVD Mortality,0.0126
+BTH,2018,CVD Mortality_UCI,0.0128
+BTH,2018,CVD Mortality_LCI,0.0124
+BTH,2018,CVD hospital admissions,0.0122
+BTH,2018,CVD hospital admissions_UCI,0.0125
+BTH,2018,CVD hospital admissions_LCI,0.012
+BTH,2018,RD Mortality,0.0124
+BTH,2018,RD Mortality_UCI,0.0127
+BTH,2018,RD Mortality_LCI,0.0122
+BTH,2018,RD hospital admissions,0.0123
+BTH,2018,RD hospital admissions_UCI,0.0126
+BTH,2018,RD hospital admissions_LCI,0.0121
+BTH,2019,All-cause Mortality,0.0246
+BTH,2019,All-cause Mortality_UCI,0.0248
+BTH,2019,All-cause Mortality_LCI,0.0243
+BTH,2019,CVD Mortality,0.0246
+BTH,2019,CVD Mortality_UCI,0.0248
+BTH,2019,CVD Mortality_LCI,0.0243
+BTH,2019,CVD hospital admissions,0.024
+BTH,2019,CVD hospital admissions_UCI,0.0243
+BTH,2019,CVD hospital admissions_LCI,0.0236
+BTH,2019,RD Mortality,0.0243
+BTH,2019,RD Mortality_UCI,0.0247
+BTH,2019,RD Mortality_LCI,0.0239
+BTH,2019,RD hospital admissions,0.0242
+BTH,2019,RD hospital admissions_UCI,0.0245
+BTH,2019,RD hospital admissions_LCI,0.0238
+BTH,2020,All-cause Mortality,0.0384
+BTH,2020,All-cause Mortality_UCI,0.0386
+BTH,2020,All-cause Mortality_LCI,0.0382
+BTH,2020,CVD Mortality,0.0384
+BTH,2020,CVD Mortality_UCI,0.0386
+BTH,2020,CVD Mortality_LCI,0.0382
+BTH,2020,CVD hospital admissions,0.0379
+BTH,2020,CVD hospital admissions_UCI,0.0382
+BTH,2020,CVD hospital admissions_LCI,0.0377
+BTH,2020,RD Mortality,0.0382
+BTH,2020,RD Mortality_UCI,0.0385
+BTH,2020,RD Mortality_LCI,0.0379
+BTH,2020,RD hospital admissions,0.0381
+BTH,2020,RD hospital admissions_UCI,0.0384
+BTH,2020,RD hospital admissions_LCI,0.0378
+BTH,2021,All-cause Mortality,0.0473
+BTH,2021,All-cause Mortality_UCI,0.0475
+BTH,2021,All-cause Mortality_LCI,0.0471
+BTH,2021,CVD Mortality,0.0473
+BTH,2021,CVD Mortality_UCI,0.0475
+BTH,2021,CVD Mortality_LCI,0.0472
+BTH,2021,CVD hospital admissions,0.0468
+BTH,2021,CVD hospital admissions_UCI,0.0471
+BTH,2021,CVD hospital admissions_LCI,0.0466
+BTH,2021,RD Mortality,0.0471
+BTH,2021,RD Mortality_UCI,0.0474
+BTH,2021,RD Mortality_LCI,0.0468
+BTH,2021,RD hospital admissions,0.047
+BTH,2021,RD hospital admissions_UCI,0.0473
+BTH,2021,RD hospital admissions_LCI,0.0467
+BTH,2022,All-cause Mortality,0.0309
+BTH,2022,All-cause Mortality_UCI,0.031
+BTH,2022,All-cause Mortality_LCI,0.0307
+BTH,2022,CVD Mortality,0.0309
+BTH,2022,CVD Mortality_UCI,0.0311
+BTH,2022,CVD Mortality_LCI,0.0307
+BTH,2022,CVD hospital admissions,0.0305
+BTH,2022,CVD hospital admissions_UCI,0.0307
+BTH,2022,CVD hospital admissions_LCI,0.0303
+BTH,2022,RD Mortality,0.0307
+BTH,2022,RD Mortality_UCI,0.031
+BTH,2022,RD Mortality_LCI,0.0304
+BTH,2022,RD hospital admissions,0.0306
+BTH,2022,RD hospital admissions_UCI,0.0308
+BTH,2022,RD hospital admissions_LCI,0.0304
+BTH,2023,All-cause Mortality,0.0622
+BTH,2023,All-cause Mortality_UCI,0.0624
+BTH,2023,All-cause Mortality_LCI,0.062
+BTH,2023,CVD Mortality,0.0622
+BTH,2023,CVD Mortality_UCI,0.0624
+BTH,2023,CVD Mortality_LCI,0.062
+BTH,2023,CVD hospital admissions,0.0617
+BTH,2023,CVD hospital admissions_UCI,0.062
+BTH,2023,CVD hospital admissions_LCI,0.0615
+BTH,2023,RD Mortality,0.062
+BTH,2023,RD Mortality_UCI,0.0623
+BTH,2023,RD Mortality_LCI,0.0617
+BTH,2023,RD hospital admissions,0.0619
+BTH,2023,RD hospital admissions_UCI,0.0622
+BTH,2023,RD hospital admissions_LCI,0.0616
+CYC,2016,All-cause Mortality,0.0098
+CYC,2016,All-cause Mortality_UCI,0.01
+CYC,2016,All-cause Mortality_LCI,0.0095
+CYC,2016,CVD Mortality,0.0096
+CYC,2016,CVD Mortality_UCI,0.0098
+CYC,2016,CVD Mortality_LCI,0.0094
+CYC,2016,CVD hospital admissions,0.0093
+CYC,2016,CVD hospital admissions_UCI,0.0095
+CYC,2016,CVD hospital admissions_LCI,0.0091
+CYC,2016,RD Mortality,0.0096
+CYC,2016,RD Mortality_UCI,0.0097
+CYC,2016,RD Mortality_LCI,0.0094
+CYC,2016,RD hospital admissions,0.0094
+CYC,2016,RD hospital admissions_UCI,0.0097
+CYC,2016,RD hospital admissions_LCI,0.0092
+CYC,2017,All-cause Mortality,0.0371
+CYC,2017,All-cause Mortality_UCI,0.0376
+CYC,2017,All-cause Mortality_LCI,0.0366
+CYC,2017,CVD Mortality,0.0368
+CYC,2017,CVD Mortality_UCI,0.0372
+CYC,2017,CVD Mortality_LCI,0.0364
+CYC,2017,CVD hospital admissions,0.0362
+CYC,2017,CVD hospital admissions_UCI,0.0366
+CYC,2017,CVD hospital admissions_LCI,0.0357
+CYC,2017,RD Mortality,0.0367
+CYC,2017,RD Mortality_UCI,0.0371
+CYC,2017,RD Mortality_LCI,0.0363
+CYC,2017,RD hospital admissions,0.0364
+CYC,2017,RD hospital admissions_UCI,0.0369
+CYC,2017,RD hospital admissions_LCI,0.036
+CYC,2018,All-cause Mortality,0.0201
+CYC,2018,All-cause Mortality_UCI,0.0204
+CYC,2018,All-cause Mortality_LCI,0.0198
+CYC,2018,CVD Mortality,0.0199
+CYC,2018,CVD Mortality_UCI,0.0201
+CYC,2018,CVD Mortality_LCI,0.0197
+CYC,2018,CVD hospital admissions,0.0195
+CYC,2018,CVD hospital admissions_UCI,0.0198
+CYC,2018,CVD hospital admissions_LCI,0.0193
+CYC,2018,RD Mortality,0.0199
+CYC,2018,RD Mortality_UCI,0.0201
+CYC,2018,RD Mortality_LCI,0.0196
+CYC,2018,RD hospital admissions,0.0197
+CYC,2018,RD hospital admissions_UCI,0.02
+CYC,2018,RD hospital admissions_LCI,0.0194
+CYC,2019,All-cause Mortality,0.0215
+CYC,2019,All-cause Mortality_UCI,0.0218
+CYC,2019,All-cause Mortality_LCI,0.0211
+CYC,2019,CVD Mortality,0.0213
+CYC,2019,CVD Mortality_UCI,0.0215
+CYC,2019,CVD Mortality_LCI,0.021
+CYC,2019,CVD hospital admissions,0.0208
+CYC,2019,CVD hospital admissions_UCI,0.0211
+CYC,2019,CVD hospital admissions_LCI,0.0206
+CYC,2019,RD Mortality,0.0212
+CYC,2019,RD Mortality_UCI,0.0215
+CYC,2019,RD Mortality_LCI,0.021
+CYC,2019,RD hospital admissions,0.021
+CYC,2019,RD hospital admissions_UCI,0.0213
+CYC,2019,RD hospital admissions_LCI,0.0207
+CYC,2020,All-cause Mortality,0.0171
+CYC,2020,All-cause Mortality_UCI,0.0172
+CYC,2020,All-cause Mortality_LCI,0.0169
+CYC,2020,CVD Mortality,0.017
+CYC,2020,CVD Mortality_UCI,0.0171
+CYC,2020,CVD Mortality_LCI,0.0169
+CYC,2020,CVD hospital admissions,0.0168
+CYC,2020,CVD hospital admissions_UCI,0.0169
+CYC,2020,CVD hospital admissions_LCI,0.0167
+CYC,2020,RD Mortality,0.017
+CYC,2020,RD Mortality_UCI,0.0171
+CYC,2020,RD Mortality_LCI,0.0169
+CYC,2020,RD hospital admissions,0.0169
+CYC,2020,RD hospital admissions_UCI,0.017
+CYC,2020,RD hospital admissions_LCI,0.0168
+CYC,2021,All-cause Mortality,0.0366
+CYC,2021,All-cause Mortality_UCI,0.0368
+CYC,2021,All-cause Mortality_LCI,0.0365
+CYC,2021,CVD Mortality,0.0366
+CYC,2021,CVD Mortality_UCI,0.0367
+CYC,2021,CVD Mortality_LCI,0.0364
+CYC,2021,CVD hospital admissions,0.0364
+CYC,2021,CVD hospital admissions_UCI,0.0365
+CYC,2021,CVD hospital admissions_LCI,0.0362
+CYC,2021,RD Mortality,0.0365
+CYC,2021,RD Mortality_UCI,0.0366
+CYC,2021,RD Mortality_LCI,0.0364
+CYC,2021,RD hospital admissions,0.0364
+CYC,2021,RD hospital admissions_UCI,0.0366
+CYC,2021,RD hospital admissions_LCI,0.0363
+CYC,2022,All-cause Mortality,0.0238
+CYC,2022,All-cause Mortality_UCI,0.0239
+CYC,2022,All-cause Mortality_LCI,0.0237
+CYC,2022,CVD Mortality,0.0238
+CYC,2022,CVD Mortality_UCI,0.0238
+CYC,2022,CVD Mortality_LCI,0.0237
+CYC,2022,CVD hospital admissions,0.0237
+CYC,2022,CVD hospital admissions_UCI,0.0237
+CYC,2022,CVD hospital admissions_LCI,0.0236
+CYC,2022,RD Mortality,0.0238
+CYC,2022,RD Mortality_UCI,0.0238
+CYC,2022,RD Mortality_LCI,0.0237
+CYC,2022,RD hospital admissions,0.0237
+CYC,2022,RD hospital admissions_UCI,0.0238
+CYC,2022,RD hospital admissions_LCI,0.0236
+CYC,2023,All-cause Mortality,0.0524
+CYC,2023,All-cause Mortality_UCI,0.0524
+CYC,2023,All-cause Mortality_LCI,0.0524
+CYC,2023,CVD Mortality,0.0524
+CYC,2023,CVD Mortality_UCI,0.0524
+CYC,2023,CVD Mortality_LCI,0.0524
+CYC,2023,CVD hospital admissions,0.0524
+CYC,2023,CVD hospital admissions_UCI,0.0524
+CYC,2023,CVD hospital admissions_LCI,0.0523
+CYC,2023,RD Mortality,0.0524
+CYC,2023,RD Mortality_UCI,0.0524
+CYC,2023,RD Mortality_LCI,0.0524
+CYC,2023,RD hospital admissions,0.0524
+CYC,2023,RD hospital admissions_UCI,0.0524
+CYC,2023,RD hospital admissions_LCI,0.0524
+China,2016,All-cause Mortality,0.0119
+China,2016,All-cause Mortality_UCI,0.0121
+China,2016,All-cause Mortality_LCI,0.0118
+China,2016,CVD Mortality,0.0119
+China,2016,CVD Mortality_UCI,0.012
+China,2016,CVD Mortality_LCI,0.0118
+China,2016,CVD hospital admissions,0.0115
+China,2016,CVD hospital admissions_UCI,0.0118
+China,2016,CVD hospital admissions_LCI,0.0113
+China,2016,RD Mortality,0.0118
+China,2016,RD Mortality_UCI,0.012
+China,2016,RD Mortality_LCI,0.0117
+China,2016,RD hospital admissions,0.0113
+China,2016,RD hospital admissions_UCI,0.0118
+China,2016,RD hospital admissions_LCI,0.0108
+China,2017,All-cause Mortality,0.0135
+China,2017,All-cause Mortality_UCI,0.0136
+China,2017,All-cause Mortality_LCI,0.0134
+China,2017,CVD Mortality,0.0135
+China,2017,CVD Mortality_UCI,0.0136
+China,2017,CVD Mortality_LCI,0.0134
+China,2017,CVD hospital admissions,0.0132
+China,2017,CVD hospital admissions_UCI,0.0134
+China,2017,CVD hospital admissions_LCI,0.013
+China,2017,RD Mortality,0.0134
+China,2017,RD Mortality_UCI,0.0135
+China,2017,RD Mortality_LCI,0.0132
+China,2017,RD hospital admissions,0.0131
+China,2017,RD hospital admissions_UCI,0.0134
+China,2017,RD hospital admissions_LCI,0.0128
+China,2018,All-cause Mortality,0.0106
+China,2018,All-cause Mortality_UCI,0.0106
+China,2018,All-cause Mortality_LCI,0.0105
+China,2018,CVD Mortality,0.0105
+China,2018,CVD Mortality_UCI,0.0106
+China,2018,CVD Mortality_LCI,0.0104
+China,2018,CVD hospital admissions,0.0102
+China,2018,CVD hospital admissions_UCI,0.0104
+China,2018,CVD hospital admissions_LCI,0.01
+China,2018,RD Mortality,0.0104
+China,2018,RD Mortality_UCI,0.0106
+China,2018,RD Mortality_LCI,0.0103
+China,2018,RD hospital admissions,0.0101
+China,2018,RD hospital admissions_UCI,0.0104
+China,2018,RD hospital admissions_LCI,0.0098
+China,2019,All-cause Mortality,0.0128
+China,2019,All-cause Mortality_UCI,0.0129
+China,2019,All-cause Mortality_LCI,0.0127
+China,2019,CVD Mortality,0.0127
+China,2019,CVD Mortality_UCI,0.0128
+China,2019,CVD Mortality_LCI,0.0126
+China,2019,CVD hospital admissions,0.0125
+China,2019,CVD hospital admissions_UCI,0.0127
+China,2019,CVD hospital admissions_LCI,0.0123
+China,2019,RD Mortality,0.0126
+China,2019,RD Mortality_UCI,0.0128
+China,2019,RD Mortality_LCI,0.0125
+China,2019,RD hospital admissions,0.0124
+China,2019,RD hospital admissions_UCI,0.0127
+China,2019,RD hospital admissions_LCI,0.0121
+China,2020,All-cause Mortality,0.0163
+China,2020,All-cause Mortality_UCI,0.0164
+China,2020,All-cause Mortality_LCI,0.0162
+China,2020,CVD Mortality,0.0163
+China,2020,CVD Mortality_UCI,0.0164
+China,2020,CVD Mortality_LCI,0.0162
+China,2020,CVD hospital admissions,0.016
+China,2020,CVD hospital admissions_UCI,0.0162
+China,2020,CVD hospital admissions_LCI,0.0158
+China,2020,RD Mortality,0.0162
+China,2020,RD Mortality_UCI,0.0164
+China,2020,RD Mortality_LCI,0.0161
+China,2020,RD hospital admissions,0.0158
+China,2020,RD hospital admissions_UCI,0.0162
+China,2020,RD hospital admissions_LCI,0.0155
+China,2021,All-cause Mortality,0.0138
+China,2021,All-cause Mortality_UCI,0.0139
+China,2021,All-cause Mortality_LCI,0.0137
+China,2021,CVD Mortality,0.0138
+China,2021,CVD Mortality_UCI,0.0139
+China,2021,CVD Mortality_LCI,0.0137
+China,2021,CVD hospital admissions,0.0136
+China,2021,CVD hospital admissions_UCI,0.0137
+China,2021,CVD hospital admissions_LCI,0.0135
+China,2021,RD Mortality,0.0137
+China,2021,RD Mortality_UCI,0.0138
+China,2021,RD Mortality_LCI,0.0136
+China,2021,RD hospital admissions,0.0135
+China,2021,RD hospital admissions_UCI,0.0137
+China,2021,RD hospital admissions_LCI,0.0133
+China,2022,All-cause Mortality,0.0121
+China,2022,All-cause Mortality_UCI,0.0121
+China,2022,All-cause Mortality_LCI,0.012
+China,2022,CVD Mortality,0.0121
+China,2022,CVD Mortality_UCI,0.0121
+China,2022,CVD Mortality_LCI,0.012
+China,2022,CVD hospital admissions,0.0118
+China,2022,CVD hospital admissions_UCI,0.012
+China,2022,CVD hospital admissions_LCI,0.0117
+China,2022,RD Mortality,0.012
+China,2022,RD Mortality_UCI,0.0121
+China,2022,RD Mortality_LCI,0.0119
+China,2022,RD hospital admissions,0.0117
+China,2022,RD hospital admissions_UCI,0.012
+China,2022,RD hospital admissions_LCI,0.0115
+China,2023,All-cause Mortality,0.0176
+China,2023,All-cause Mortality_UCI,0.0177
+China,2023,All-cause Mortality_LCI,0.0175
+China,2023,CVD Mortality,0.0176
+China,2023,CVD Mortality_UCI,0.0176
+China,2023,CVD Mortality_LCI,0.0175
+China,2023,CVD hospital admissions,0.0174
+China,2023,CVD hospital admissions_UCI,0.0175
+China,2023,CVD hospital admissions_LCI,0.0173
+China,2023,RD Mortality,0.0175
+China,2023,RD Mortality_UCI,0.0176
+China,2023,RD Mortality_LCI,0.0175
+China,2023,RD hospital admissions,0.0173
+China,2023,RD hospital admissions_UCI,0.0175
+China,2023,RD hospital admissions_LCI,0.0171
+PRD,2016,All-cause Mortality,0.0089
+PRD,2016,All-cause Mortality_UCI,0.009
+PRD,2016,All-cause Mortality_LCI,0.0087
+PRD,2016,CVD Mortality,0.0087
+PRD,2016,CVD Mortality_UCI,0.0089
+PRD,2016,CVD Mortality_LCI,0.0086
+PRD,2016,CVD hospital admissions,0.0089
+PRD,2016,CVD hospital admissions_UCI,0.009
+PRD,2016,CVD hospital admissions_LCI,0.0088
+PRD,2016,RD Mortality,0.0089
+PRD,2016,RD Mortality_UCI,0.009
+PRD,2016,RD Mortality_LCI,0.0088
+PRD,2016,RD hospital admissions,0.0083
+PRD,2016,RD hospital admissions_UCI,0.0087
+PRD,2016,RD hospital admissions_LCI,0.0079
+PRD,2017,All-cause Mortality,0.0243
+PRD,2017,All-cause Mortality_UCI,0.0243
+PRD,2017,All-cause Mortality_LCI,0.0243
+PRD,2017,CVD Mortality,0.0243
+PRD,2017,CVD Mortality_UCI,0.0243
+PRD,2017,CVD Mortality_LCI,0.0243
+PRD,2017,CVD hospital admissions,0.0243
+PRD,2017,CVD hospital admissions_UCI,0.0243
+PRD,2017,CVD hospital admissions_LCI,0.0243
+PRD,2017,RD Mortality,0.0243
+PRD,2017,RD Mortality_UCI,0.0243
+PRD,2017,RD Mortality_LCI,0.0243
+PRD,2017,RD hospital admissions,0.0243
+PRD,2017,RD hospital admissions_UCI,0.0243
+PRD,2017,RD hospital admissions_LCI,0.0243
+PRD,2018,All-cause Mortality,0.023
+PRD,2018,All-cause Mortality_UCI,0.023
+PRD,2018,All-cause Mortality_LCI,0.023
+PRD,2018,CVD Mortality,0.023
+PRD,2018,CVD Mortality_UCI,0.023
+PRD,2018,CVD Mortality_LCI,0.023
+PRD,2018,CVD hospital admissions,0.023
+PRD,2018,CVD hospital admissions_UCI,0.023
+PRD,2018,CVD hospital admissions_LCI,0.023
+PRD,2018,RD Mortality,0.023
+PRD,2018,RD Mortality_UCI,0.023
+PRD,2018,RD Mortality_LCI,0.023
+PRD,2018,RD hospital admissions,0.023
+PRD,2018,RD hospital admissions_UCI,0.023
+PRD,2018,RD hospital admissions_LCI,0.023
+PRD,2019,All-cause Mortality,0.0028
+PRD,2019,All-cause Mortality_UCI,0.0028
+PRD,2019,All-cause Mortality_LCI,0.0028
+PRD,2019,CVD Mortality,0.0028
+PRD,2019,CVD Mortality_UCI,0.0028
+PRD,2019,CVD Mortality_LCI,0.0028
+PRD,2019,CVD hospital admissions,0.0028
+PRD,2019,CVD hospital admissions_UCI,0.0028
+PRD,2019,CVD hospital admissions_LCI,0.0028
+PRD,2019,RD Mortality,0.0028
+PRD,2019,RD Mortality_UCI,0.0028
+PRD,2019,RD Mortality_LCI,0.0028
+PRD,2019,RD hospital admissions,0.0028
+PRD,2019,RD hospital admissions_UCI,0.0028
+PRD,2019,RD hospital admissions_LCI,0.0028
+PRD,2020,All-cause Mortality,3.00E-04
+PRD,2020,All-cause Mortality_UCI,3.00E-04
+PRD,2020,All-cause Mortality_LCI,3.00E-04
+PRD,2020,CVD Mortality,3.00E-04
+PRD,2020,CVD Mortality_UCI,3.00E-04
+PRD,2020,CVD Mortality_LCI,3.00E-04
+PRD,2020,CVD hospital admissions,3.00E-04
+PRD,2020,CVD hospital admissions_UCI,3.00E-04
+PRD,2020,CVD hospital admissions_LCI,3.00E-04
+PRD,2020,RD Mortality,3.00E-04
+PRD,2020,RD Mortality_UCI,3.00E-04
+PRD,2020,RD Mortality_LCI,3.00E-04
+PRD,2020,RD hospital admissions,3.00E-04
+PRD,2020,RD hospital admissions_UCI,3.00E-04
+PRD,2020,RD hospital admissions_LCI,3.00E-04
+PRD,2021,All-cause Mortality,0.0023
+PRD,2021,All-cause Mortality_UCI,0.0023
+PRD,2021,All-cause Mortality_LCI,0.0023
+PRD,2021,CVD Mortality,0.0023
+PRD,2021,CVD Mortality_UCI,0.0023
+PRD,2021,CVD Mortality_LCI,0.0023
+PRD,2021,CVD hospital admissions,0.0023
+PRD,2021,CVD hospital admissions_UCI,0.0023
+PRD,2021,CVD hospital admissions_LCI,0.0023
+PRD,2021,RD Mortality,0.0023
+PRD,2021,RD Mortality_UCI,0.0023
+PRD,2021,RD Mortality_LCI,0.0023
+PRD,2021,RD hospital admissions,0.0023
+PRD,2021,RD hospital admissions_UCI,0.0023
+PRD,2021,RD hospital admissions_LCI,0.0023
+PRD,2022,All-cause Mortality,2.00E-04
+PRD,2022,All-cause Mortality_UCI,2.00E-04
+PRD,2022,All-cause Mortality_LCI,2.00E-04
+PRD,2022,CVD Mortality,2.00E-04
+PRD,2022,CVD Mortality_UCI,2.00E-04
+PRD,2022,CVD Mortality_LCI,2.00E-04
+PRD,2022,CVD hospital admissions,2.00E-04
+PRD,2022,CVD hospital admissions_UCI,2.00E-04
+PRD,2022,CVD hospital admissions_LCI,2.00E-04
+PRD,2022,RD Mortality,2.00E-04
+PRD,2022,RD Mortality_UCI,2.00E-04
+PRD,2022,RD Mortality_LCI,2.00E-04
+PRD,2022,RD hospital admissions,2.00E-04
+PRD,2022,RD hospital admissions_UCI,2.00E-04
+PRD,2022,RD hospital admissions_LCI,2.00E-04
+PRD,2023,All-cause Mortality,1.00E-04
+PRD,2023,All-cause Mortality_UCI,1.00E-04
+PRD,2023,All-cause Mortality_LCI,1.00E-04
+PRD,2023,CVD Mortality,1.00E-04
+PRD,2023,CVD Mortality_UCI,1.00E-04
+PRD,2023,CVD Mortality_LCI,1.00E-04
+PRD,2023,CVD hospital admissions,1.00E-04
+PRD,2023,CVD hospital admissions_UCI,1.00E-04
+PRD,2023,CVD hospital admissions_LCI,1.00E-04
+PRD,2023,RD Mortality,1.00E-04
+PRD,2023,RD Mortality_UCI,1.00E-04
+PRD,2023,RD Mortality_LCI,1.00E-04
+PRD,2023,RD hospital admissions,1.00E-04
+PRD,2023,RD hospital admissions_UCI,1.00E-04
+PRD,2023,RD hospital admissions_LCI,1.00E-04
+YRD,2016,All-cause Mortality,0.027
+YRD,2016,All-cause Mortality_UCI,0.0272
+YRD,2016,All-cause Mortality_LCI,0.0268
+YRD,2016,CVD Mortality,0.0265
+YRD,2016,CVD Mortality_UCI,0.0268
+YRD,2016,CVD Mortality_LCI,0.0262
+YRD,2016,CVD hospital admissions,0.0265
+YRD,2016,CVD hospital admissions_UCI,0.0269
+YRD,2016,CVD hospital admissions_LCI,0.0261
+YRD,2016,RD Mortality,0.0265
+YRD,2016,RD Mortality_UCI,0.0269
+YRD,2016,RD Mortality_LCI,0.026
+YRD,2016,RD hospital admissions,0.0256
+YRD,2016,RD hospital admissions_UCI,0.0265
+YRD,2016,RD hospital admissions_LCI,0.0247
+YRD,2017,All-cause Mortality,0.0302
+YRD,2017,All-cause Mortality_UCI,0.0304
+YRD,2017,All-cause Mortality_LCI,0.03
+YRD,2017,CVD Mortality,0.0298
+YRD,2017,CVD Mortality_UCI,0.03
+YRD,2017,CVD Mortality_LCI,0.0295
+YRD,2017,CVD hospital admissions,0.0298
+YRD,2017,CVD hospital admissions_UCI,0.0301
+YRD,2017,CVD hospital admissions_LCI,0.0294
+YRD,2017,RD Mortality,0.0297
+YRD,2017,RD Mortality_UCI,0.0301
+YRD,2017,RD Mortality_LCI,0.0294
+YRD,2017,RD hospital admissions,0.0291
+YRD,2017,RD hospital admissions_UCI,0.0298
+YRD,2017,RD hospital admissions_LCI,0.0284
+YRD,2018,All-cause Mortality,0.0467
+YRD,2018,All-cause Mortality_UCI,0.0468
+YRD,2018,All-cause Mortality_LCI,0.0465
+YRD,2018,CVD Mortality,0.0463
+YRD,2018,CVD Mortality_UCI,0.0465
+YRD,2018,CVD Mortality_LCI,0.0461
+YRD,2018,CVD hospital admissions,0.0463
+YRD,2018,CVD hospital admissions_UCI,0.0466
+YRD,2018,CVD hospital admissions_LCI,0.046
+YRD,2018,RD Mortality,0.0463
+YRD,2018,RD Mortality_UCI,0.0466
+YRD,2018,RD Mortality_LCI,0.046
+YRD,2018,RD hospital admissions,0.0457
+YRD,2018,RD hospital admissions_UCI,0.0463
+YRD,2018,RD hospital admissions_LCI,0.0451
+YRD,2019,All-cause Mortality,0.0412
+YRD,2019,All-cause Mortality_UCI,0.0414
+YRD,2019,All-cause Mortality_LCI,0.0411
+YRD,2019,CVD Mortality,0.0408
+YRD,2019,CVD Mortality_UCI,0.0411
+YRD,2019,CVD Mortality_LCI,0.0406
+YRD,2019,CVD hospital admissions,0.0408
+YRD,2019,CVD hospital admissions_UCI,0.0411
+YRD,2019,CVD hospital admissions_LCI,0.0405
+YRD,2019,RD Mortality,0.0408
+YRD,2019,RD Mortality_UCI,0.0411
+YRD,2019,RD Mortality_LCI,0.0405
+YRD,2019,RD hospital admissions,0.0401
+YRD,2019,RD hospital admissions_UCI,0.0408
+YRD,2019,RD hospital admissions_LCI,0.0394
+YRD,2020,All-cause Mortality,0.0287
+YRD,2020,All-cause Mortality_UCI,0.0288
+YRD,2020,All-cause Mortality_LCI,0.0286
+YRD,2020,CVD Mortality,0.0285
+YRD,2020,CVD Mortality_UCI,0.0286
+YRD,2020,CVD Mortality_LCI,0.0284
+YRD,2020,CVD hospital admissions,0.0285
+YRD,2020,CVD hospital admissions_UCI,0.0286
+YRD,2020,CVD hospital admissions_LCI,0.0283
+YRD,2020,RD Mortality,0.0285
+YRD,2020,RD Mortality_UCI,0.0286
+YRD,2020,RD Mortality_LCI,0.0283
+YRD,2020,RD hospital admissions,0.0281
+YRD,2020,RD hospital admissions_UCI,0.0285
+YRD,2020,RD hospital admissions_LCI,0.0278
+YRD,2021,All-cause Mortality,0.0197
+YRD,2021,All-cause Mortality_UCI,0.0198
+YRD,2021,All-cause Mortality_LCI,0.0197
+YRD,2021,CVD Mortality,0.0196
+YRD,2021,CVD Mortality_UCI,0.0197
+YRD,2021,CVD Mortality_LCI,0.0196
+YRD,2021,CVD hospital admissions,0.0196
+YRD,2021,CVD hospital admissions_UCI,0.0197
+YRD,2021,CVD hospital admissions_LCI,0.0195
+YRD,2021,RD Mortality,0.0196
+YRD,2021,RD Mortality_UCI,0.0197
+YRD,2021,RD Mortality_LCI,0.0195
+YRD,2021,RD hospital admissions,0.0194
+YRD,2021,RD hospital admissions_UCI,0.0196
+YRD,2021,RD hospital admissions_LCI,0.0192
+YRD,2022,All-cause Mortality,0.0341
+YRD,2022,All-cause Mortality_UCI,0.0341
+YRD,2022,All-cause Mortality_LCI,0.0341
+YRD,2022,CVD Mortality,0.0341
+YRD,2022,CVD Mortality_UCI,0.0341
+YRD,2022,CVD Mortality_LCI,0.0341
+YRD,2022,CVD hospital admissions,0.0341
+YRD,2022,CVD hospital admissions_UCI,0.0341
+YRD,2022,CVD hospital admissions_LCI,0.0341
+YRD,2022,RD Mortality,0.0341
+YRD,2022,RD Mortality_UCI,0.0341
+YRD,2022,RD Mortality_LCI,0.0341
+YRD,2022,RD hospital admissions,0.0341
+YRD,2022,RD hospital admissions_UCI,0.0341
+YRD,2022,RD hospital admissions_LCI,0.0341
+YRD,2023,All-cause Mortality,0.0291
+YRD,2023,All-cause Mortality_UCI,0.0291
+YRD,2023,All-cause Mortality_LCI,0.0291
+YRD,2023,CVD Mortality,0.0291
+YRD,2023,CVD Mortality_UCI,0.0291
+YRD,2023,CVD Mortality_LCI,0.0291
+YRD,2023,CVD hospital admissions,0.0291
+YRD,2023,CVD hospital admissions_UCI,0.0291
+YRD,2023,CVD hospital admissions_LCI,0.0291
+YRD,2023,RD Mortality,0.0291
+YRD,2023,RD Mortality_UCI,0.0291
+YRD,2023,RD Mortality_LCI,0.0291
+YRD,2023,RD hospital admissions,0.0291
+YRD,2023,RD hospital admissions_UCI,0.0291
+YRD,2023,RD hospital admissions_LCI,0.0291
